@@ -1,16 +1,8 @@
 # Inertial Sense ROS
 
-A ROS wrapper for the Inertial Sense IMX product line.
+A ROS wrapper for the Inertial Sense IMX product line (IMX-5; IMX-6; RUG-3 and RUG-4.
 
-## NOTICE:  This repository has been ARCHIVED is should NOT be used.  The InertialSense ROS node has moved to [inertial-sense-sdk/ros](https://github.com/inertialsense/inertial-sense-sdk/tree/main/ros).
-
-## NOTICE:
-
-To use this node, the unit should be updated with the latest firmware found on the Inertial Sense [release page](https://github.com/inertialsense/inertial-sense-sdk/releases). Download the appropriate `.hex` file and use the Inertial Sense EvalTool, CLTool, or SDK to upload the firmware.
-
-<!---``` 
-#rosservice call /firmware_update ~/Download/IS_uINS-3_<...>.hex
-```-->
+## NOTICE:  This repository has been ARCHIVED and should NOT be used.  The Inertial Sense ROS nodes have moved to the [inertial-sense-sdk](https://github.com/inertialsense/inertial-sense-sdk/tree/main/ROS) repository: ROS 1 is in [ROS/ros1](https://github.com/inertialsense/inertial-sense-sdk/tree/main/ROS/ros1) and ROS 2 is in [ROS/ros2](https://github.com/inertialsense/inertial-sense-sdk/tree/main/ROS/ros2).
 
 ## Installation
 This ROS package, uses the inertial-sense-sdk as a submodule. Clone this package into the catkin workspace `src` folder, then pull the submodule.
